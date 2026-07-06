@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+dist/
+.venv/
+venv/
+
+# .NET / Visual Studio
+bin/
+obj/
+*.user
+.vs/
