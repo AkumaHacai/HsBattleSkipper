@@ -1,0 +1,23 @@
+<UserControl x:Class="HsBattleSkipper.HDT.SettingsPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Hosted inside an HDT MahApps Flyout: colours/styles come from the
+         active HDT theme, so no explicit brushes here. -->
+    <StackPanel Margin="20" Width="240">
+        <TextBlock x:Name="LangLabel" Margin="0,0,0,4"/>
+        <ComboBox x:Name="LangCombo" Margin="0,0,0,16"
+                  SelectionChanged="LangCombo_SelectionChanged"/>
+
+        <TextBlock x:Name="SizeLabel" Margin="0,0,0,4"/>
+        <DockPanel Margin="0,0,0,16">
+            <TextBlock x:Name="SizeValue" DockPanel.Dock="Right" Width="36"
+                       TextAlignment="Right"/>
+            <Slider x:Name="SizeSlider" Minimum="90" Maximum="260"
+                    TickFrequency="10" IsSnapToTickEnabled="True"
+                    ValueChanged="SizeSlider_ValueChanged"/>
+        </DockPanel>
+
+        <CheckBox x:Name="TooltipCheck" Margin="0,4,0,0"
+                  Checked="TooltipCheck_Changed" Unchecked="TooltipCheck_Changed"/>
+    </StackPanel>
+</UserControl>
